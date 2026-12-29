@@ -45,9 +45,7 @@ This project demonstrates the implementation of a GPT-style architecture, includ
 | Dropout | 0.1 |
 | Trainable parameters | 429,121 |
 
-
-
-## Model Architecture
+### Architecture Flow Diagram
 
 ```mermaid
 flowchart TD
@@ -137,7 +135,7 @@ MiniGPT-From-Scratch/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dhruvrahane22-cpu/MiniGPT-From-Scratch.git
 cd MiniGPT-From-Scratch
 ```
 
@@ -264,4 +262,4 @@ The implementation is a learning project built to understand the components of a
 
 ## Author
 
-Add your name and GitHub profile here.
+Dhruva Rahane and GitHub: https://github.com/dhruvrahane22-cpu.

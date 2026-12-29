@@ -45,6 +45,48 @@ This project demonstrates the implementation of a GPT-style architecture, includ
 | Dropout | 0.1 |
 | Trainable parameters | 429,121 |
 
+
+
+## Model Architecture
+
+```mermaid
+flowchart TD
+    A["Tiny Shakespeare Dataset"]
+    B["Character-Level Tokenizer"]
+    C["Token IDs"]
+    D["Token Embeddings"]
+    E["Positional Embeddings"]
+    F["Combined Embeddings"]
+    G["Transformer Block 1"]
+    H["Transformer Block 2"]
+    I["Final Layer Normalization"]
+    J["Linear Output Layer"]
+    K["Next-Character Logits"]
+    L["Temperature + Top-K Sampling"]
+    M["Generated Next Character"]
+    N["Decoded Shakespeare-Style Text"]
+
+    A --> B --> C
+    C --> D
+    C --> E
+    D --> F
+    E --> F
+    F --> G --> H --> I --> J --> K --> L --> M --> N
+```
+
+### Architecture Explanation
+
+1. **Dataset:** The model learns from the Tiny Shakespeare text dataset.
+2. **Character-level Tokenizer:** Converts each unique character into an integer ID.
+3. **Token Embeddings:** Converts token IDs into numerical vectors.
+4. **Positional Embeddings:** Adds information about the position of each character.
+5. **Transformer Blocks:** Two decoder-only Transformer blocks process the input sequence.
+6. **Causal Multi-Head Self-Attention:** Allows each position to attend to previous characters without accessing future characters.
+7. **Feed-Forward Network:** Processes the attention output using fully connected layers and GELU activation.
+8. **Output Layer:** Produces scores for all possible next characters.
+9. **Text Generation:** Temperature and Top-K sampling control the selection of the next character.
+10. **Decoding:** Converts generated character IDs back into readable text.
+
 ## Dataset
 
 **Tiny Shakespeare**

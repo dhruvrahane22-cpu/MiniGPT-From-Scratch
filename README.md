@@ -10,6 +10,10 @@ This project demonstrates the implementation of a GPT-style architecture, includ
 
 **Note:** MiniGPT is an experimental text-generation model, not a general-purpose conversational chatbot.
 
+## Application Preview
+
+![MiniGPT Streamlit Application](assets/minigpt_app.png)
+
 ## Features
 
 - Character-level tokenisation

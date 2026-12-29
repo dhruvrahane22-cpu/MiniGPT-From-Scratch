@@ -1,0 +1,40 @@
+MINIGPT MODEL COMPARISON
+
+Bigram training loss: 2.4551
+GPT training loss: 1.3874
+Bigram validation loss: 2.4851
+GPT validation loss: 1.6036
+Bigram validation perplexity: 12.0023
+GPT validation perplexity: 4.9709
+Validation loss improvement: 35.47%
+
+BATCH LOSS STANDARD DEVIATION
+
+Bigram training loss std: 0.0118
+GPT training loss std: 0.0205
+Bigram validation loss std: 0.0158
+GPT validation loss std: 0.0300
+
+BIGRAM GENERATED TEXT
+
+First Citizen:
+ARUS coucmorit:
+JUSAnor oovesurme was knoim wavespe
+N y ncth I spst,
+Aner mes t se otyer? MOLuseare al'enounoung my bl collithinour Ang crowan t ave trchoutheruan besh Tigis gsouis no ted thtcu wd; IZENRoer
+Anourll be.
+SABOLIO:
+SOr wane for d ZAROMAs, thimaur aloo Win:
+NThoze deeree t he thakiees,-
+
+MINIGPT GENERATED TEXT
+
+First Citizen:
+A gentleman it: thou wilt here
+The consul: that is he hanged of him,
+And will the both of that had saiden been strew to their the city
+And want back the fear ofather's life.
+
+CAPULET:
+Never the way? when drink you were she because that be run in their the surm.
+How in the despect of thy before to d

@@ -1,0 +1,71 @@
+MINIGPT - TOP-K GENERATION COMPARISON
+
+Prompt: First Citizen:
+Temperature: 0.8
+
+============================================================
+No Top-K
+============================================================
+
+First Citizen:
+A gentleman it: now are of your king, my heart citizen.
+
+MARCIUS:
+They had his senate made such a like of his worm.
+
+Third Citizen:
+And you for now, that stood a more house disperson--
+
+KING RICHARD III:
+Grandouble comes her many a brave!
+
+KING RICHARD II:
+Wrong their life, shall me to see with a d
+
+============================================================
+Top-K = 5
+============================================================
+
+First Citizen:
+A gentleman it with a part the father's simplace,
+I shall thee spite of this see about of the wear.
+
+GREMIO:
+I stay the came of his poor solf, that with a house and
+And so shall see thee death, who do be drink the wenty
+And will true are and so the secapt and all as hath
+The deceive to seek him and
+
+============================================================
+Top-K = 10
+============================================================
+
+First Citizen:
+A gentleman it: thou wilt here
+The consul: that is he hanged of him,
+And will the both of that had saiden been strew to their the city
+And want back the fear ofather's life.
+
+CAPULET:
+Never the way? when drink you were she because that be run in their the surm.
+How in the despect of thy before to d
+
+============================================================
+Top-K = 20
+============================================================
+
+First Citizen:
+A gentleman it: now are of your king, my heart citizen.
+
+MARCIUS:
+They had his senate made such a like of his worm.
+
+Third Citizen:
+And you for now, that stood a more house disperson--
+
+KING RICHARD III:
+Grandouble comes her many a brave!
+
+KING RICHARD II:
+Wrong their life, shall me to see with a d
+

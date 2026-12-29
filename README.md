@@ -262,4 +262,7 @@ The implementation is a learning project built to understand the components of a
 
 ## Author
 
-Dhruva Rahane and GitHub: https://github.com/dhruvrahane22-cpu.
+**Dhruva Rahane**
+
+GitHub: https://github.com/dhruvrahane22-cpu
+Project: https://github.com/dhruvrahane22-cpu/MiniGPT-From-Scratch
